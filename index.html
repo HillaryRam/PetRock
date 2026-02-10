@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pet Rock Store | Inicio</title>
+    <meta name="description" content="Tienda oficial de Pet Rock.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+    
+    <!-- Enlace al CSS externo -->
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="img/icono.png" type="image/png">
+</head>
+<body> <!-- Fondo marrón por defecto -->
+
+    <header>
+        <div class="logo">
+            <img src="img/logo.png" alt="Logo Pet Rock">
+        </div>
+        <nav>
+            <ul>
+                <!-- Enlaces reales a otros archivos -->
+                <li><a href="index.html" class="active" aria-current="page">Inicio</a></li>
+                <li><a href="producto.html">Productos</a></li>
+                <li><a href="contacto.html">Contactos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="container" style="text-align: center;">
+            
+            <!-- SECCIÓN HERO -->
+            <section aria-labelledby="hero-title">
+                <h1 id="hero-title" class="hero-title">No ladra. No muerde. No hace nada.</h1>
+                <p class="hero-subtitle">La mascota definitiva para la vida moderna. 100% Lealtad.</p>
+                
+                <img src="img/roca.png" alt="Foto principal de la Pet Rock" class="hero-image">
+            </section>
+
+            <!-- SECCIÓN CARACTERÍSTICAS -->
+            <section aria-labelledby="features-title">
+                <h2 id="features-title" class="features-title">¿Por qué elegir una piedra?</h2>
+                
+                <div class="features-grid">
+                    <article class="feature-card">
+                        <h3>Económica</h3>
+                        <p>0€ en comida, 0€ en veterinario. La inversión más segura.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Inmortal</h3>
+                        <p>Sobrevivirá a tus plantas, a tu coche y probablemente al sol.</p>
+                    </article>
+                    <article class="feature-card">
+                        <h3>Paz Mental</h3>
+                        <p>No necesita paseos a las 6 a.m. bajo la lluvia.</p>
+                    </article>
+                </div>
+            </section>
+
+            <!-- SECCIÓN VIDEO -->
+            <section aria-label="Video promocional">
+                <video src="img/video.mp4" controls class="secondary-image" aria-label="pet rock es un hábitat natural">
+                    Lo sentimos, el video no se puede reproducir en este navegador o dispositivo.
+                </video>
+                <p class="secondary-text">Tu nueva mejor amiga esperando ser adoptada.</p>
+
+                <a href="producto.html" class="cta-button">Adopta tu pet rock</a>
+            </section>
+        </div>
+    </main>
+
+    <footer>
+        <p>© 2024 Pet Rock Store. Ninguna piedra fue maltratada.</p>
+        <p style="margin-top: 10px;">
+            <a href="#">Aviso Legal</a> | <a href="#">Accesibilidad</a>
+        </p>
+    </footer>
+
+</body>
+</html>
