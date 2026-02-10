@@ -33,4 +33,4 @@ cd PetRock
 
 ## 📝 Licencia
 
-© 2024 Pet Rock Store. Ninguna piedra fue maltratada en la creación de esta web.
+© 2026 Pet Rock Store. Ninguna piedra fue maltratada en la creación de esta web.
